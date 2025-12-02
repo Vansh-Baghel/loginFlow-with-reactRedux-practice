@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "outDir": "dist"
+  },
+  "include": ["index.ts", "controllers/**/*", "middleware/**/*", "models/**/*", "routes/**/*", "utils/**/*"],
+  "exclude": ["dist", "node_modules"]
+}
